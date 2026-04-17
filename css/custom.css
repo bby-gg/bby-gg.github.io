@@ -1,0 +1,31 @@
+/* 文章卡片透明 */
+.recent-post-item,
+.card-widget {
+  background: rgba(255, 255, 255, 0.85) !important;
+}
+
+/* 页面主体透明 */
+#post,
+#page,
+#archive,
+#tag,
+#category {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* 导航栏透明 */
+#nav,
+#footer {
+  background: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* 顶部图透明 */
+#page-header {
+  background: transparent !important;
+}
+
+/* 强制背景图 */
+body {
+  background: url(/images/bg.jpg) fixed !important;
+  background-size: cover !important;
+}
